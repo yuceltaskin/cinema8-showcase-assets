@@ -6,7 +6,7 @@ Covers, 3D models and pictures used by the interactive video examples made in Ci
 |---|---|
 | `covers/examples/<category>/` | One cover for each showcase example, taken from its opening frame |
 | `covers/course-…`, `covers/onboarding-…`, `covers/training-…` | Covers for the courses, the onboarding videos and the trainings |
-| `models/disc-brake/` | `brake.glb`, the disc brake model with its animation and worn-part looks, and `studio.hdr`, the light it is shown in |
+| `models/disc-brake/` | `brake.glb`, the disc brake model with its animation and worn-part looks, its pictures in `textures/`, and `studio.hdr`, the light it is shown in |
 | `images/disc-brake/` | The picture shown while the model loads, and the part pictures for the building step |
 
 ## Using a file in Cinema8
@@ -18,6 +18,8 @@ https://raw.githubusercontent.com/yuceltaskin/cinema8-showcase-assets/main/model
 ```
 
 Paste it into the model link of the 3D Model Viewer widget.
+
+Keep the `textures` folder next to the model. The Cinema8 player does not load pictures packed inside a GLB, so they are separate files here.
 
 ## The disc brake model
 
